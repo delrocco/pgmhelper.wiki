@@ -1,0 +1,1 @@
+I blogged about using these scripts here: [https://joe.delrocco.org/2017/01/26/pgm-scripts/](https://joe.delrocco.org/2017/01/26/pgm-scripts/)
